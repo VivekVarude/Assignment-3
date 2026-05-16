@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+body {
+  background: linear-gradient(120deg, #600730, #70104b, #210b37, #140127);
+  min-height: 100%;
+}
+nav h3{
+    line-height: 15px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav{
+    width: 98%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: squid game;
+    color: white;
+    padding: 30px 80px;
+    border: 1px solid rgb(244, 177, 7);
+    border-radius: 20px;
+    margin: 20px;
+}
+#select{
+    position: relative;
+    left: 40px;
+}
+.mid-nav{
+    
+    display: flex;
+    gap: 40px;
+}
+
+@font-face {
+    font-family: squid game;
+    src: url(./Game\ Of\ Squids.ttf);
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.left img{
+    position: relative;
+    left: 50px;
+    padding: 40px;
+    max-height: 350px;
+    width: 500px;
+}
+.left p{
+    position: absolute;
+    top: 54%;
+    left: 90px;
+    font-family: squid game;
+    font-size: 200;
+    color: white;
+    margin-bottom: 30px;
+}
+.left i{
+    border-radius: 50px;
+    background-color: white;
+    color: black;
+    padding: 1px;
+}
+.left button{
+    position:relative;
+    right: 400px;
+    top: 20px;
+    padding: 15px 25px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #1a0710, #70104b, #210b37, #140127);
+    color: white;
+    font-family: squid game;
+}
+.left #l-btn{
+    background: linear-gradient(120deg, rgb(255, 115, 0),rgb(242, 7, 109));
+}
+section .right img{
+    height: 400px;
+    width: 500px; 
+    border-radius: 20px;
+}
+.right{
+    height: 350px;
+    width: 450px;
+    position: relative;
+    bottom: 250px;
+    left: 900px;
+    overflow: hidden;
+    border-radius: 40px;
+    display: flex;
+    justify-content: flex-end;
+}
+section .bottom img{
+    height: 200px;
+    width: 300px;
+}
+
+section .bottom{
+    display: flex;
+    align-items:flex-end;
+    justify-content: space-around;
+    position: absolute;
+    top: 600px;
+    height: 30%;
+    width: 100%;
+    background: linear-gradient(60deg ,rgb(244, 132, 4),rgb(41, 4, 52), rgb(171, 3, 31));
+    border: 1px solid goldenrod;
+    border-radius: 15px;
+}
+section .bottom img{
+    border-radius: 20px;
+}
